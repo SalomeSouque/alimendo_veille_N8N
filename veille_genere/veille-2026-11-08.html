@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthèse de veille — Alimendo — 2026-11-08</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 60rem; margin: 0 auto; padding: 1.5rem; color: #1a1a1a; background: #fff; line-height: 1.6; }
+  h1 { font-size: 1.75rem; border-bottom: 3px solid #7a1f5c; padding-bottom: .5rem; }
+  h2 { font-size: 1.3rem; margin-top: 2rem; color: #7a1f5c; }
+  h3 { font-size: 1.1rem; margin-bottom: .25rem; }
+  article { border-left: 4px solid #c9c9c9; padding-left: 1rem; margin: 1.25rem 0; }
+  .meta { font-size: .9rem; color: #3a3a3a; margin: .25rem 0 .5rem; }
+  .impact { font-weight: 600; }
+  a { color: #0b4f96; }
+  a:focus, a:hover { outline: 2px solid #0b4f96; outline-offset: 2px; }
+  footer { margin-top: 3rem; border-top: 1px solid #ccc; padding-top: 1rem; font-size: .85rem; color: #444; }
+  pre { white-space: pre-wrap; background: #f4f4f4; padding: 1rem; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Synthèse de veille — Alimendo</h1>
+  <p>Semaine du 2026-11-08. Projet étudiant — veille technique et réglementaire (compétences A3 / C6).</p>
+</header>
+<main>
+<section aria-labelledby="resume-titre">
+    <h2 id="resume-titre">Résumé de la semaine</h2>
+    <p>La période du 1er au 8 novembre 2026 est marquée par plusieurs évolutions significatives sur l'Axe A, avec l'annonce de la dépréciation prochaine de Python 3.10 dans LangChain, la sortie de la version 3.1.0 de n8n et la mise à jour des API et paramètres de Mistral AI. Sur l'Axe B, la CNIL a publié une recommandation encadrant l'usage des outils de rejeu de session sur les applications et sites web. Enfin, sur l'Axe C, une étude clinique apporte des éléments de nuance sur l'impact métabolique des produits laitiers entiers.</p></section><section aria-labelledby="axe-A">
+      <h2 id="axe-A">Axe A — Service d'IA intégré</h2><article>
+        <h3>Mises à jour de LangChain et dépréciation annoncée de Python 3.10</h3>
+        <p class="meta">
+          <span>Source : github.com/langchain-ai/langchain</span> —
+          <time datetime="2026-11-05">2026-11-05</time> —
+          <span class="impact">Impact : Action requise</span> —
+          <span>Pertinence : 3/3</span>
+        </p>
+        <p>LangChain a publié plusieurs versions correctives (langchain-core 1.7.4 à 1.7.6, langchain 1.4.9) améliorant la gestion des refus et des flux. Une alerte officielle confirme l'abandon du support de Python 3.10 prévu lors des sorties de langchain-core 1.8.0 et langchain 1.5.0.</p><p><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.4">Consulter « Mises à jour de LangChain et dépréciation annoncée de Python 3.10 » sur le site de la source</a></p></article><article>
+        <h3>Publication de n8n v3.1.0 et correctifs de la branche v2.47.x</h3>
+        <p class="meta">
+          <span>Source : github.com/n8n-io/n8n</span> —
+          <time datetime="2026-11-04">2026-11-04</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 3/3</span>
+        </p>
+        <p>L'outil d'orchestration n8n a déployé sa version 3.1.0 ainsi que des révisions 2.47.x, apportant des correctifs sur les nœuds AI Agent, l'évaluation des expressions et l'affichage des rapports de migration.</p><p><a href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.1.0">Consulter « Publication de n8n v3.1.0 et correctifs de la branche v2.47.x » sur le site de la source</a></p></article><article>
+        <h3>Mises à jour API Mistral AI et SDK Python v3.7.0</h3>
+        <p class="meta">
+          <span>Source : docs.mistral.ai</span> —
+          <time datetime="2026-11-06">2026-11-06</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 3/3</span>
+        </p>
+        <p>Mistral AI a officialisé le lancement d'API de modération et de batch, l'introduction des paramètres presence_penalty et frequency_penalty, ainsi qu'un réajustement du facteur de température (0.43) sur les modèles Pixtral et Ministral.</p><p><a href="https://docs.mistral.ai/resources/changelogs">Consulter « Mises à jour API Mistral AI et SDK Python v3.7.0 » sur le site de la source</a></p></article></section><section aria-labelledby="axe-B">
+      <h2 id="axe-B">Axe B — Cadre réglementaire</h2><article>
+        <h3>Outils de rejeu de session : la CNIL publie sa recommandation pour guider les acteurs</h3>
+        <p class="meta">
+          <span>Source : cnil.fr</span> —
+          <time datetime="2026-11-05">2026-11-05</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 3/3</span>
+        </p>
+        <p>La CNIL a publié une recommandation officielle pour encadrer l'utilisation des outils de rejeu de session (« session replay ») qui enregistrent l'activité des utilisateurs sur les sites et applications. Le texte précise les conditions de mise en conformité RGPD pour l'analyse du comportement en ligne.</p><p><a href="https://www.cnil.fr/fr/rejeu-de-session-recommandation">Consulter « Outils de rejeu de session : la CNIL publie sa recommandation pour guider les acteurs » sur le site de la source</a></p></article></section><section aria-labelledby="axe-C">
+      <h2 id="axe-C">Axe C — État de l'art scientifique</h2><article>
+        <h3>For decades, we were told to avoid full-fat dairy. New research says otherwise</h3>
+        <p class="meta">
+          <span>Source : sciencedaily.com</span> —
+          <time datetime="2026-11-06">2026-11-06</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 2/3</span>
+        </p>
+        <p>Une étude interventionnelle de 12 semaines indique que la consommation de trois portions quotidiennes de produits laitiers entiers n'a pas dégradé le poids, le cholestérol ni la résistance à l'insuline chez les participants, tout en montrant une amélioration de la pression artérielle.</p><p><a href="https://www.sciencedaily.com/releases/2026/11/261105081000.htm">Consulter « For decades, we were told to avoid full-fat dairy. New research says otherwise » sur le site de la source</a></p></article></section><section aria-labelledby="ecartes-titre">
+      <h2 id="ecartes-titre">Articles écartés (hors périmètre ou faible pertinence)</h2><ul><li>Recherches internes : quelles sont les obligations pour les professionnels de santé ?</li><li>Ordre du jour de la séance plénière du 5 novembre 2026</li><li>Rejeu de session : ces outils qui enregistrent votre activité en ligne</li><li>Privacy for Kids : le CEPD lance une plateforme dédiée à la vie privée des enfants</li><li>De la grossesse à l’arrivée de bébé, avec sérénité - Alimentation, activité physique et bien-être</li><li>Drinking 2–3 cups of coffee a day linked to dramatically lower dementia risk</li><li>AI helps Stanford scientists discover a “natural Ozempic” with a surprising advantage</li><li>Scientists discover new Alzheimer’s drug that repairs DNA damage and reduces brain inflammation</li><li>Experts say high blood pressure guidelines are missing half the equation</li><li>Kids who eat more ultra-processed foods show a troubling brain response</li><li>Scientists discover surprising heart benefits of eating avocado and mango every day</li><li>Drinking tea may help protect your heart, but there’s a surprising catch</li><li>Even moderate drinking linked to cancer and early death, major study finds</li><li>Scientists discover a surprising brain benefit of eating peanuts every day</li><li>Scientists discover that some “unhealthy” diets can boost cancer immunotherapy in mice</li><li>Airbnb prépare un agent IA qui pourrait organiser vos vacances de A à Z</li><li>Pangram étend sa technologie de détection de l’IA aux images et aux vidéos</li><li>ChatGPT représente désormais 20 % du volume de recherches de Google, selon OpenAI</li><li>Microsoft brevète une IA capable de modifier les paroles et les mouvements des lèvres en direct</li><li>Le New York Times poursuit Brave pour avoir utilisé ses articles sans autorisation</li><li>Google, OpenAI et Microsoft s’accordent pour permettre aux sites web de refuser l’utilisation de leurs contenus par les IA</li><li>OpenAI rapproche ChatGPT et Codex en unifiant leurs quotas d’utilisation</li><li>Nous Research Releases Arete-27B that Cuts Qwen3.8-27B Propaganda From 22% to 0.9%</li><li>Buoyant Releases Kinference: An Open Source Inference Control Plane for Kubernetes and vLLM</li><li>Baidu Releases ERNIE 5.5 Flash Base: A 280B MoE Base Model With 14B Active Parameters</li><li>Google AI Research Releases Agile Deliberation Framework for Gray-Area Image Classifiers</li><li>Ricursive AI Releases Ripple-65B Preview: A 65B Dense Open-Weight Model Scoring 80.5 on Terminal-Bench 2.1</li><li>Anthropic Releases FlashProve: Cryptographic Proofs That a Reply Came From Committed Weights</li><li>Deep Principle Releases Hydrogen-1.0: A 753B Open-Weight Model for Scientific Discovery</li><li>Meet qwenGPU: Qwen3.5-2B With 45 Compiled GPU Layers That Run CUDA</li><li>ToyBlocks: A controlled world for robot learning and evaluation</li><li>Egyptian and Nigerian English join the Open ASR Leaderboard</li><li>New NVIDIA Cosmos 3 Open Models for Interactive World Simulation</li><li>A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.</li><li>Dharma Field Extractor: Any Document In, Structured Fields in JSON Out</li><li>Palette: teaching a small model to build decks in your design language</li><li>CWE-bench v2: More coverage, quality, and transparency</li><li>Transformers Model Integration Contracts</li></ul></section>
+</main>
+<footer>
+  <p>Document généré automatiquement à partir des flux RSS surveillés, puis relu manuellement.
+  Les informations proviennent des sources citées ; elles ne constituent pas un conseil médical.</p>
+</footer>
+</body>
+</html>
