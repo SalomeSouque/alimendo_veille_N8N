@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthèse de veille — Alimendo — 2026-12-07</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 60rem; margin: 0 auto; padding: 1.5rem; color: #1a1a1a; background: #fff; line-height: 1.6; }
+  h1 { font-size: 1.75rem; border-bottom: 3px solid #7a1f5c; padding-bottom: .5rem; }
+  h2 { font-size: 1.3rem; margin-top: 2rem; color: #7a1f5c; }
+  h3 { font-size: 1.1rem; margin-bottom: .25rem; }
+  article { border-left: 4px solid #c9c9c9; padding-left: 1rem; margin: 1.25rem 0; }
+  .meta { font-size: .9rem; color: #3a3a3a; margin: .25rem 0 .5rem; }
+  .impact { font-weight: 600; }
+  a { color: #0b4f96; }
+  a:focus, a:hover { outline: 2px solid #0b4f96; outline-offset: 2px; }
+  footer { margin-top: 3rem; border-top: 1px solid #ccc; padding-top: 1rem; font-size: .85rem; color: #444; }
+  pre { white-space: pre-wrap; background: #f4f4f4; padding: 1rem; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Synthèse de veille — Alimendo</h1>
+  <p>Semaine du 2026-12-07. Projet étudiant — veille technique et réglementaire (compétences A3 / C6).</p>
+</header>
+<main>
+<section aria-labelledby="resume-titre">
+    <h2 id="resume-titre">Résumé de la semaine</h2>
+    <p>La période du 30 novembre au 7 décembre 2026 est marquée par des évolutions techniques significatives de la stack applicative, notamment une modification de comportement sur la génération des identifiants de messages dans LangChain ainsi que des mises à jour de n8n. Sur le plan réglementaire, l'application progressive de l'AI Act renforce la traçabilité des contenus générés par IA. Côté scientifique, une revue systématique Cochrane apporte un éclairage plus nuancé sur les propriétés antalgiques du curcuma.</p></section><section aria-labelledby="axe-A">
+      <h2 id="axe-A">Axe A — Service d'IA intégré</h2><article>
+        <h3>LangChain : évolutions de langchain-core (1.9.0 à 1.9.2) et des paquets intégrés</h3>
+        <p class="meta">
+          <span>Source : GitHub (langchain-ai/langchain)</span> —
+          <time datetime="2026-12-07">2026-12-07</time> —
+          <span class="impact">Impact : Action requise</span> —
+          <span>Pertinence : 3/3</span>
+        </p>
+        <p>La version 1.9.0 de langchain-core introduit un changement de comportement par défaut en attribuant automatiquement un identifiant unique (UUID) à chaque objet BaseMessage lors de sa création. Cette modification vise à stabiliser le rejeu des exécutions dans LangGraph, mais peut impacter les tests d'assertion existants.</p><p><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2">Consulter « LangChain : évolutions de langchain-core (1.9.0 à 1.9.2) et des paquets intégrés » sur le site de la source</a></p></article><article>
+        <h3>n8n : publication des versions de maintenance 3.5.4, 3.4.5 et 2.50.8</h3>
+        <p class="meta">
+          <span>Source : GitHub (n8n-io/n8n)</span> —
+          <time datetime="2026-12-07">2026-12-07</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 3/3</span>
+        </p>
+        <p>Plusieurs correctifs ont été déployés sur le moteur d'orchestration n8n pour prévenir les fuites de connexion des déclencheurs en cas d'erreur à l'exécution et optimiser l'évaluation native des expressions.</p><p><a href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4">Consulter « n8n : publication des versions de maintenance 3.5.4, 3.4.5 et 2.50.8 » sur le site de la source</a></p></article><article>
+        <h3>Annonce de la génération de modèles Qwen 4</h3>
+        <p class="meta">
+          <span>Source : Hugging Face Blog</span> —
+          <time datetime="2026-12-04">2026-12-04</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 2/3</span>
+        </p>
+        <p>Alibaba présente la nouvelle génération de modèles Qwen 4 orientée vers les exécutions locales sur appareil. Cette évolution de l'écosystème est à suivre pour anticiper de futures versions multimodales VLM applicables au projet.</p><p><a href="https://huggingface.co/blog/qwen4">Consulter « Annonce de la génération de modèles Qwen 4 » sur le site de la source</a></p></article></section><section aria-labelledby="axe-B">
+      <h2 id="axe-B">Axe B — Cadre réglementaire</h2><article>
+        <h3>Entrée en vigueur des exigences de signature numérique pour les contenus générés par IA en Europe</h3>
+        <p class="meta">
+          <span>Source : Siècle Digital</span> —
+          <time datetime="2026-12-03">2026-12-03</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 2/3</span>
+        </p>
+        <p>Dans le cadre de l'AI Act, les fournisseurs de systèmes d'intelligence artificielle doivent intégrer des mécanismes d'identification ou de signature numérique sur les contenus générés afin d'en garantir la transparence.</p><p><a href="https://siecledigital.fr/2026/12/03/les-contenus-generes-par-ia-doivent-desormais-porter-une-signature-numerique-en-europe/">Consulter « Entrée en vigueur des exigences de signature numérique pour les contenus générés par IA en Europe » sur le site de la source</a></p></article></section><section aria-labelledby="axe-C">
+      <h2 id="axe-C">Axe C — État de l'art scientifique</h2><article>
+        <h3>Une revue Cochrane nuance l'efficacité du curcuma sur les douleurs articulaires</h3>
+        <p class="meta">
+          <span>Source : ScienceDaily</span> —
+          <time datetime="2026-12-01">2026-12-01</time> —
+          <span class="impact">Impact : À surveiller</span> —
+          <span>Pertinence : 2/3</span>
+        </p>
+        <p>Une synthèse Cochrane conclut que les compléments de curcuma apportent un soulagement modéré et inférieur aux attentes dans l'arthrose du genou, tout en soulignant des limites méthodologiques dans les essais cliniques évalués.</p><p><a href="https://www.sciencedaily.com/releases/2026/11/261129014715.htm">Consulter « Une revue Cochrane nuance l'efficacité du curcuma sur les douleurs articulaires » sur le site de la source</a></p></article></section><section aria-labelledby="ecartes-titre">
+      <h2 id="ecartes-titre">Articles écartés (hors périmètre ou faible pertinence)</h2><ul><li>Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques</li><li>Ordre du jour de la séance plénière du 3 décembre 2026</li><li>[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes</li><li>Flash Sécurité Patient - « Erreurs de diagnostic des méningites bactériennes. Faites chauffer vos méninges pour sauver les leurs »</li><li>Recueillir et prendre en compte le point de vue des personnes en situation de grande précarité</li><li>Sous-vêtements adaptés au port des prothèses mammaires externes : Phase contradictoire suite à un avis de projet au JO du 30 octobre 2026</li><li>De la grossesse à l’arrivée de bébé, avec sérénité - Alimentation, activité physique et bien-être</li><li>Popular sleep supplement linked to a 90% higher risk of heart failure</li><li>This popular fermented food could help flush nanoplastics from your body</li><li>Popular artificial sweetener contains a chemical that can break apart human DNA</li><li>Scientists discover a surprising source of protein we’ve been throwing away</li><li>Popular dairy alternatives could leave you short on four essential nutrients</li><li>Keto diets may trigger weight loss for all the wrong reasons</li><li>New drug burns fat even on a diet packed with fat and sugar</li><li>A common vitamin could help fight fatty liver disease at its roots</li><li>Popular brain-boosting supplement ingredient linked to shorter lifespan in men</li><li>A nutrient found in red meat and fitness supplements may fuel inflammation</li><li>Vitamin B12 may be far more important for healthy aging than we thought</li><li>This ancient herbal remedy could make it easier to drink less alcohol</li><li>Low vitamin D levels may be costing you sleep every night</li><li>Massive study of 8.8 million people links ultra-processed foods to eight major health risks</li><li>Ultra-processed foods may change your brain in just two weeks</li><li>Why some keto diets fuel inflammation instead of fighting it</li><li>One of the most widely used food additives may trigger gut inflammation</li><li>OpenAI déploie ses Dots en France, une nouvelle génération d’agents IA capables d’accomplir des tâches en toute autonomie</li><li>Meta commercialise un nouvel accessoire à 299 dollars, mais à quoi sert-il vraiment ?</li><li>Pour Emmanuel Macron, les géants de l’IA doivent répondre des dérives de leurs modèles</li><li>Google prépare pour 2027 un moteur de recherche qui vous connaît et agit à votre place</li><li>Fêtes locales, événements associatifs, marchés de Noël…Les affiches générées par IA sont partout et font débat</li><li>Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang</li><li>Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code</li><li>Ash: a leading Physical AI model built for the edge</li><li>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</li><li>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</li><li>EVA-Bench Goes Multilingual: What English Scores Don't Tell You</li><li>Voice Code Bench joins the Open ASR Leaderboard</li><li>Harness Engineering Through Configuration: What VAKRA Taught CUGA</li><li>State of Open Source on Hugging Face: Fall 2026</li><li>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</li><li>AutoFA: Towards Targeted AI Improvement</li><li>Edge AI in wonderland</li></ul></section>
+</main>
+<footer>
+  <p>Document généré automatiquement à partir des flux RSS surveillés, puis relu manuellement.
+  Les informations proviennent des sources citées ; elles ne constituent pas un conseil médical.</p>
+</footer>
+</body>
+</html>
